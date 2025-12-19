@@ -1,0 +1,327 @@
+/* ===================== VARIABLES Y RESET ===================== */ 
+:root {
+    --green: #4CAF4F;
+    --dark: #263238;
+    --gray: #717171;
+    --light: #F5F7FA;
+    --white: #ffffff; 
+}
+
+body { 
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.6; }
+
+img {
+    max-width: 100%;
+    display: block; 
+}
+
+a { 
+    text-decoration: none;
+    color: inherit; }
+
+/* ===================== HEADER ===================== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: var(--white); 
+}
+
+.nav a { 
+    margin: 0 15px;
+    color: var(--gray);
+    font-weight: 500; }
+
+.nav a:hover { 
+    color: var(--green);
+}
+
+.button{
+    display: flex; gap: 12px; 
+}
+
+button { 
+    border: none;
+    cursor: pointer;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: 600; 
+}
+
+button.glass { 
+    background: transparent;
+    color: var(--green); 
+    }
+
+button.green { 
+    background: var(--green);
+    color: var(--white); 
+}
+
+/* ===================== HERO ===================== */ 
+.hero { 
+    background: var(--light); 
+    padding: 80px 8%; 
+}
+
+.conteneder {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px; 
+}
+
+.hero h1 span { 
+    color: var(--green); 
+}
+
+.hero p { 
+    color: var(--gray); 
+    max-width: 500px; 
+}
+
+.hero button { 
+    margin-top: 30px; 
+    background: var(--green); 
+    color: var(--white); 
+}
+
+/* ===================== CLIENTS ===================== */ 
+.clients { 
+    padding: 60px 8%; 
+    text-align: center; 
+}
+
+.text__center h2 { 
+    font-size: 32px; 
+    margin-bottom: 10px; 
+}
+
+.text__center p { 
+    color: var(--gray); 
+}
+
+.clients div:last-child { 
+    margin-top: 40px; 
+    display: flex; 
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+    gap: 30px; 
+}
+
+/* ===================== MANAGE ===================== */ 
+.manage { 
+    padding: 80px 8%; 
+    background: var(--white); 
+    text-align: center; 
+}
+
+.manage__card { 
+    margin-top: 40px; 
+    padding: 30px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05); 
+    max-width: 320px; 
+    display: inline-block; 
+    margin-inline: 15px; 
+}
+
+.manage__card h2 { 
+    font-size: 20px; 
+    margin: 20px 0 10px; 
+}
+
+.manage__card p { 
+    color: var(--gray); 
+    font-size: 14px; 
+}
+
+/* ===================== PIXELGRADE ===================== */ 
+.Pixelgrade { 
+    padding: 80px 8%; 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 50px; 
+    align-items: center; 
+}
+
+.Pixelgrade_text h2 { 
+    font-size: 32px; 
+    margin-bottom: 20px; 
+}
+
+.Pixelgrade_text p { 
+    color: var(--gray); 
+}
+
+.Pixelgrade button { 
+    background: var(--green); 
+    color: var(--white); 
+    margin-top: 20px; 
+}
+
+/* ===================== HELPING ===================== */ 
+.Helping { 
+    padding: 80px 8%; 
+    background: var(--light); 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 40px; 
+    text-align: center; 
+}
+
+.title__help { 
+    grid-column: 1 / -1; 
+}
+
+.title__help h2.green { 
+    color: var(--green); 
+}
+
+.icons h3 { 
+    font-size: 24px; 
+    margin-top: 10px; 
+}
+
+.icons p { 
+    color: var(--gray); 
+}
+
+/* ===================== TESLA ===================== */ 
+
+.tesla { 
+    padding: 80px 8%; 
+    background: var(--light); 
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.text__tesal p { 
+    color: var(--gray); 
+    max-width: 800px; 
+}
+
+.name__tesla { 
+    margin-top: 20px; 
+}
+
+.link__tesla a { 
+    color: var(--green); 
+    font-weight: 600; 
+}
+
+/* ===================== MARKETING ===================== */ 
+
+.marketing { 
+    padding: 80px 8%; 
+    text-align: center; 
+}
+
+.text__marketing { 
+    max-width: 700px; 
+    margin: auto; 
+}
+
+.card__marketing { 
+    margin-top: 40px; 
+    display: inline-block; 
+    max-width: 320px; 
+    margin-inline: 15px; 
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05); 
+    border-radius: 10px; 
+    overflow: hidden; 
+}
+
+.card__marketing p { 
+    padding: 15px; 
+    font-weight: 600; 
+}
+
+.card__marketing a { 
+    display: block; 
+    padding: 15px; 
+    color: var(--green); 
+}
+
+/* ===================== GET DEMO ===================== */ 
+.get__demo { 
+    padding: 80px 8%; 
+    background: var(--light); 
+    text-align: center; 
+}
+
+.get__demo h1 { 
+    font-size: 36px; 
+    margin-bottom: 30px; 
+}
+
+.get__demo button {
+    background: var(--green);
+    color: var(--white); 
+}
+
+/* ===================== FOOTER ===================== */ 
+
+footer { 
+    background: var(--dark); 
+    color: var(--white); 
+    padding: 60px 8%; 
+    display: grid; 
+    grid-template-columns: 2fr 3fr; 
+    gap: 60px; 
+}
+
+footer a { 
+    color: #ccc;
+    display: block;
+    margin-top: 10px; 
+    }
+
+footer h3 { 
+    margin-bottom: 15px; 
+}
+
+footer input { 
+    padding: 10px; 
+    border-radius: 6px; 
+    border: none; width: 100%; 
+}
+
+/* ===================== RESPONSIVE ===================== */ 
+@media (max-width: 900px) { 
+    .conteneder, .Pixelgrade { 
+        grid-template-columns: 1fr; 
+        text-align: center; }
+
+.Helping { 
+    grid-template-columns: 1fr 1fr; 
+}
+
+footer { 
+    grid-template-columns: 1fr; 
+    } 
+}
+
+@media (max-width: 600px) { 
+    header { 
+        flex-direction: column;
+        gap: 20px; 
+        }
+
+    .Helping { 
+        grid-template-columns: 1fr; 
+        }
+
+    .hero h1 { 
+        font-size: 36px; 
+        } 
+}
